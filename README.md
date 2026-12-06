@@ -1,2 +1,2 @@
 # .github
-Developing team of Atomik
+CurseStone oficial Organization
